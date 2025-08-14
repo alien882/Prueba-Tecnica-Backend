@@ -30,4 +30,5 @@ Para ejecutar la aplicación sigue los siguientes pasos:
 - El usuario de la BD debe tener permisos de **superusuario** para el **paso 4**
 - El *PORT* en el paso 5 es el puerto configurado en el archivo `.env`
 - Se puede omitir el comando `npx prisma generate` ya que se ejecuta automaticamente en el **paso 4**
+- Puede configurar otra base de datos que [soporta prisma](https://www.prisma.io/docs/orm/reference/supported-databases), solo cambie el `provider` en el archivo `schema.prisma` y ajuste la variable `DATABASE_URL` en el archivo `.env`
 - Ejecuta los comandos dentro de la carpeta del proyecto
